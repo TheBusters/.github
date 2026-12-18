@@ -13,4 +13,5 @@
 ## Notes
 <!-- Decisions, limits, open points. Link decision/feature records in hb-dev/docs if there are any. -->
 
+- Security self-check: <!-- points of the security checklist the change touches, and the result -->
 - Related PRs: <!-- e.g. TheBusters/hb-dev#3, or "none" -->
